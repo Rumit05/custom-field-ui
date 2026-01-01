@@ -1,0 +1,23 @@
+api_version = "2025-01"
+
+[[extensions]]
+name = "custom-text-field"
+handle = "custom-text-field"
+type = "ui_extension"
+uid = "0302cacf-21f1-4336-a5ea-1b81aca1b77a4f8fbd12"
+
+[extensions.capabilities]
+api_access = true
+block_progress = true
+network_access = true
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.block.render"
+
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "block_id"
+type = "single_line_text_field"
+name = "Block ID"
+description = "Enter the Block ID you created in the app dashboard"
